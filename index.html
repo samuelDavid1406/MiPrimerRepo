@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device/width, initial-scale=1.0">
+    <title>Inversiones Diansvid C.A. | Servicios Textiles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1> Inversiones Diansvid C.A </h1>
+        <p> Expertos en Cofección y Acabados Textiles </p>
+    </header>
+
+    <nav>
+        <a href="#Inicio"> Inicio </a>
+        <a href="#Servicios"> Servicios </a>
+        <a href="#Nosotros"> Nosotros </a>
+        <a href="#Contacto"> Contacto </a>
+    </nav>
+
+    <div class="container">
+
+        <section id="Inicio" class="hero">
+            <h2 style="text-align: center; margin-top:
+            40px;"> Calidad y Precisión en cada Puntada </h2>
+            <p> Desde 1999, brindando soluciones
+                textiles integrales para la industria
+                de la moda y uniformidad. </p>
+        </section>
+
+        <section id="Servicios">
+            <h2 style="text-align: center; margin-top:
+             40px;"> Nuestros Servicios Especializados </h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3> Trazado y Corte </h3>
+                    <p> Realizamos el trazado de patrones
+                        y el corte de precisión
+                        sobre diversas telas para
+                        garantizar el mejor
+                        aprovechamineto del material. </p>
+
+            <img src="img/trazado.jpeg" alt="Trazado" class="img-servicio">
+            </div>
+
+            <div class="service-card">
+                <h3> Cofección y Costura</h3>
+                <p> Servicios de costura industrial
+                    para camisas, pantalones,
+                    chemises y más, con acabados
+                    profesionales. </p>
+
+            <img src="img/costura.jpeg" alt="Costura" class="img-servicio">
+            </div>
+            
+            <div class="service-card">
+                <h3> Ojal y Botón </h3>
+                <p> Contamos con maquinaria
+                    especializada para el remate
+                    final de sus prendas: apertura
+                    de ojales y colocación de botones
+                    de alta resistencia. </p>
+
+            <img src="img/acabados.jpeg" alt="Acabados" class="img-servicio">
+            </div>
+        </div>
+
+    </section>
+    <section id="Nosotros" style="margin-top: 40px;">
+        <h2 style="text-align: center; margin-top:
+            40px;"> Nuestra Historia </h2>
+        <p> Inversiones Diasnvid C.A. nació como un
+            sueño de emprendimiento y fe. Lo que
+            comenzó en 1999 con maquinaria alquilada
+            en parroquia Sucre Catia, hoy es un fábrica consolidado
+            en San Agustín del Norte, equipado
+            con tecnología propia y un equipo
+            humano dedicado a la excelencia textil. </p>
+    
+    <section id="Contacto" style="margin-top: 40px;">
+        <h2 style="text-align: center; margin-top:
+            40px;"> Contáctanos </h2>
+            <p> <b> Dirección: </b> Av. Este 16,
+            Esquina Alcabala a Tenería, San Agustín
+            del Norte, Caracas. </p>
+
+            <p> <b>WhatsApp:</b> <a href="https://wa.me/584241396296    " target="_blank" style="color: #25d366; font-weight: bold; text-decoration: none;"> +58 424-139.62.96 </a></p>
+            <p> <b>Instagram:</b> <a href="https://www.instagram.com/inversionesdiansvid.ca/" target="_blank" style="color: #e1306c; font-weight: bold; text-decoration: none;"> @inversionesdiansvid </a></p>
+
+            <p>¿Tienes un lote de prendas que
+                necesitan acabado? ¡Visítanos o
+                solicita Información! </p>
+    </section>
+
+    </div>
+
+    <footer>
+        <p> &copy; 2026 Inversiones Diansvid C.A. -
+            Todos los derechos reservados. </p>
+        <p class="rif"> RIF: J-40327528-5 </p>
+
+        <p>
+            <a href="https://wa.me/584241396296" target="_blank" style="color: white; margin-right: 15px;">WhatsApp</a>
+            <a href="https://www.instagram.com/inversionesdiansvid.ca/" target="_blank" style="color: white;">Instagram</a>
+        </p>
+    </footer>
+
+    <div id="modalLogin" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarModal()">&times;</span>
+        
+            <h2> Acceso Administrativo </h2>
+            <p> Inversiones Diansvid C.A. </p>
+
+            <form action="validar_login.php" method="POST">
+                <div class="form-group">
+                    <label> Usuario: </label>
+                    <input type="text" name="usuario" required placeholder="Tu usuario">
+                </div>
+
+                <div class="form-group">
+                    <label> Contraseña: </label>
+                    <input type="password" name="password" required placeholder="******">
+                </div>
+
+                <button type="submit" class="btn-login"> Iniciar Sesión </button>
+            </form>
+
+            <p class="modal-footer">
+                ¿Solo vienes de visita?
+                <a href="javascript:void(0)" onclick="cerrarModal()"> Continuar sin registrarse </a>
+            </p>
+        </div>
+    </div>
+
+<script>
+    function cerrarModal() {
+        // Buscamos el elemento por su ID y lo ocultamos
+        document.getElementById('modalLogin').style.display = 'none';
+    }
+
+    // Opcional: Cerrar si el usuario hace clic fuera de la cajita blanca
+    window,onclick = function(event) {
+        var modal = document.getElementById('modalLogin');
+        if (event.target == modal) {
+            cerrarModal();
+        }
+    }
+</script>
+</body>
+</html>
